@@ -24,3 +24,14 @@ Then open http://localhost:3000
 - `app/api/joke/route.js` — Serverless API (Edge runtime)
 - `public/manifest.json`, `public/robots.txt`, `public/favicon.png` — static assets
 - `next.config.js`, `package.json` — config
+
+## 👨‍💻 Author
+
+**Kartik Tyagi**
+
+---
+
+## ⭐ Show Your Support
+
+If you like this project, give it a ⭐ on GitHub!
+
